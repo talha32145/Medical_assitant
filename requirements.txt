@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+google-genai
+langchain-core
+langchain-community
+langchain-classic
+langchain-huggingface
+langchain-pinecone
+sentence-transformers
+pinecone
+pypdf
